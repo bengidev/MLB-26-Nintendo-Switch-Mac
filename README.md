@@ -1,6 +1,8 @@
-# Fastball: MLB The Show 26, native on Windows
+# Fastball: MLB The Show 26, native on Windows & macOS (Apple Silicon)
 
-Fastball is a native Windows port of MLB The Show 26 for Switch.
+Fastball is a native port of MLB The Show 26 for Switch.
+
+> **macOS Apple Silicon (ARM64) Port:** This fork adds native macOS ARM64 support via MoltenVK & SDL3, including standalone `.app` packaging with Metal Performance HUD. See **[`docs/macos.md`](docs/macos.md)** for build instructions and technical details. Upstream credit: [`sam110411/fastball`](https://github.com/sam110411/fastball).
 
 <a href="https://recomplauncher.com/game/mlbts-native"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
