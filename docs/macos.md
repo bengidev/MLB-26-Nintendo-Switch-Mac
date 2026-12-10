@@ -47,6 +47,10 @@ Place your own Switch dumps (`<base>.nsp` and `<update-1.0.20>.nsp`) and `prod.k
   --keys gamefiles/prod.keys \
   --titlekeys gamefiles/title.keys \
   --extract-all "gamefiles/<base>.nsp" "gamefiles/<update>.nsp" work/romfs
+# 1. or, without keys, from one .nup of the game with its 1.0.20 update (made from your own dump with the NUP tool,
+#    https://github.com/a55uka/nup; zstd needs Python 3.14 or the zstandard package)
+.venv/bin/python -I tools/nup_dump.py gamefiles/<game>.nup work/romfs --extract-all
+nup extract gamefiles/<game>.nup work/update/exefs --package update --subtree exefs
 
 # 2. Generate recompiled C code with 1.0.20 patches
 .venv/bin/python -I recomp/gen.py \
