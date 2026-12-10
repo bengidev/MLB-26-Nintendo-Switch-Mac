@@ -243,7 +243,7 @@ Things to watch:
 [RecompLauncher](https://recomplauncher.com) installs and updates the port from the GitHub releases. `recomplauncher.json`
 at the repository root is copied into each release (`tools/make_release.py`) and tells it how:
 
-- Easy Setup asks for the base NSP, the update NSP and prod.keys, then runs the setup without a window:
+- Easy Setup asks for the game and the update (.nup, or NSPs with prod.keys), then runs the setup without a window:
   `python/python.exe -m installer --base ... --update ... --keys ... --dest "{install}/MLBTS" --launcher`.
 - `--launcher` prints `progress <0..1> <text>` lines instead of the JSON events (`installer/events.py` ProgressLines), ends
   the tools if the launcher stops the setup (`installer/cli.py`), and allows the install folder inside the setup
